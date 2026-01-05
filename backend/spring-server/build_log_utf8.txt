@@ -1,0 +1,39 @@
+﻿[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Detecting the operating system and CPU architecture
+[INFO] ------------------------------------------------------------------------
+[INFO] os.detected.name: windows
+[INFO] os.detected.arch: x86_64
+[INFO] os.detected.bitness: 64
+[INFO] os.detected.version: 10.0
+[INFO] os.detected.version.major: 10
+[INFO] os.detected.version.minor: 0
+[INFO] os.detected.classifier: windows-x86_64
+[INFO] 
+[INFO] ---------------------< com.lab:hotel-reservation >----------------------
+[INFO] Building hotel-reservation 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ hotel-reservation ---
+[INFO] Deleting C:\Users\sabou\OneDrive\Bureau\all tp\Etude-de-Cas-Analyse-Scalabilit-Performance\backend\spring-server\target
+[INFO] 
+[INFO] --- protobuf:0.6.1:compile (default) @ hotel-reservation ---
+[INFO] Compiling 1 proto file(s) to C:\Users\sabou\OneDrive\Bureau\all tp\Etude-de-Cas-Analyse-Scalabilit-Performance\backend\spring-server\target\generated-sources\protobuf\java
+[WARNING] PROTOC: C:\Users\sabou\OneDrive\Bureau\all tp\Etude-de-Cas-Analyse-Scalabilit-Performance\backend\spring-server\target\protoc-dependencies\9e25dd72413965ca200dff93f0688742: warning: directory does not exist.
+
+[INFO] 
+[INFO] --- protobuf:0.6.1:compile-custom (default) @ hotel-reservation ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.810 s
+[INFO] Finished at: 2026-01-05T02:44:37+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.xolstice.maven.plugins:protobuf-maven-plugin:0.6.1:compile-custom (default) on project hotel-reservation: Execution default of goal org.xolstice.maven.plugins:protobuf-maven-plugin:0.6.1:compile-custom failed: C:\Users\sabou\OneDrive\Bureau\all tp\Etude-de-Cas-Analyse-Scalabilit-Performance\backend\spring-server\target\protoc-dependencies\bac2412f131f9faa395df18b6497f540\grpc\binlog\v1 does not exist -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/PluginExecutionException
